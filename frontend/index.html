@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo NFT — Mint</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Demo NFT</h1>
+    <p class="sub">A minimal wallet-connect mint page (Sepolia testnet)</p>
+
+    <div id="status" class="status" role="status">Not connected</div>
+
+    <div class="row">
+      <button id="minus" class="step" aria-label="Decrease quantity">−</button>
+      <span id="qty" class="qty">1</span>
+      <button id="plus" class="step" aria-label="Increase quantity">+</button>
+    </div>
+
+    <p class="total">Total: <span id="total">0.01</span> ETH <span class="muted">+ gas</span></p>
+
+    <button id="connect" class="primary">Connect Wallet</button>
+    <button id="mint" class="primary hidden">Mint</button>
+
+    <dl class="info">
+      <div><dt>Contract</dt><dd id="addr">—</dd></div>
+      <div><dt>Minted</dt><dd id="supply">—</dd></div>
+      <div><dt>Wallet</dt><dd id="wallet">—</dd></div>
+    </dl>
+
+    <p class="note">
+      Testnet only. Get free Sepolia ETH from a faucet — this never touches real funds.
+    </p>
+  </main>
+
+  <!-- ethers v6 from a CDN; no build step needed -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
